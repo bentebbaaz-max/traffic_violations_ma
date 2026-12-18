@@ -1,0 +1,182 @@
+[
+  {
+    "code": "M-101",
+    "title": "تجاوز السرعة المسموح بها بـ 30 إلى أقل من 50 كلم/س",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 4,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-102",
+    "title": "عدم احترام إشارة قف (STOP) أو الضوء الأحمر",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 4,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-103",
+    "title": "السير في الاتجاه الممنوع",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 4,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-104",
+    "title": "التجاوز المعيب أو الخطير",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 4,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-105",
+    "title": "السير على طريق سيار دون أداء رسم المرور أو الوقوف في شريط التوقف الاستعجالي",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 3,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-106",
+    "title": "تجاوز الخط المتصل",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 4,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-107",
+    "title": "عدم التوفر على المراقبة التقنية (La Visite Technique)",
+    "degree": "first",
+    "fineAmount": 700,
+    "reducedFineAmount": 400,
+    "pointsDeducted": 3,
+    "legalReference": "المادة 184 من مدونة السير"
+  },
+  {
+    "code": "M-201",
+    "title": "استعمال الهاتف باليد أثناء السياقة",
+    "degree": "second",
+    "fineAmount": 500,
+    "reducedFineAmount": 300,
+    "pointsDeducted": 3,
+    "legalReference": "المادة 185 من مدونة السير"
+  },
+  {
+    "code": "M-202",
+    "title": "عدم استعمال حزام السلامة",
+    "degree": "second",
+    "fineAmount": 500,
+    "reducedFineAmount": 300,
+    "pointsDeducted": 2,
+    "legalReference": "المادة 185 من مدونة السير"
+  },
+  {
+    "code": "M-203",
+    "title": "تجاوز السرعة المسموح بها بأقل من 20 كلم/س",
+    "degree": "second",
+    "fineAmount": 500,
+    "reducedFineAmount": 300,
+    "pointsDeducted": 1,
+    "legalReference": "المادة 185 من مدونة السير"
+  },
+  {
+    "code": "M-204",
+    "title": "عدم احترام حق الأسبقية للراجلين أو المركبات",
+    "degree": "second",
+    "fineAmount": 500,
+    "reducedFineAmount": 300,
+    "pointsDeducted": 2,
+    "legalReference": "المادة 185 من مدونة السير"
+  },
+  {
+    "code": "M-205",
+    "title": "الوقوف أو التوقف فوق الرصيف أو في ممر الراجلين",
+    "degree": "second",
+    "fineAmount": 500,
+    "reducedFineAmount": 300,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 185 من مدونة السير"
+  },
+  {
+    "code": "M-301",
+    "title": "عدم اشتغال مصباح واحد أو أكثر من أضواء الوضع أو التقابل",
+    "degree": "third",
+    "fineAmount": 300,
+    "reducedFineAmount": 150,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 186 من مدونة السير"
+  },
+  {
+    "code": "M-302",
+    "title": "عدم توفر المركبة على مثلث التنبيه المسبق",
+    "degree": "third",
+    "fineAmount": 300,
+    "reducedFineAmount": 150,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 186 من مدونة السير"
+  },
+  {
+    "code": "M-303",
+    "title": "استعمال المنبه الصوتي في الأماكن الممنوعة",
+    "degree": "third",
+    "fineAmount": 300,
+    "reducedFineAmount": 150,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 186 من مدونة السير"
+  },
+  {
+    "code": "M-304",
+    "title": "عدم الإدلاء برخصة السياقة أو شهادة التسجيل عند المراقبة",
+    "degree": "third",
+    "fineAmount": 300,
+    "reducedFineAmount": 150,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 186 من مدونة السير"
+  },
+  {
+    "code": "J-001",
+    "title": "السياقة تحت تأثير الكحول أو مواد مخدرة",
+    "degree": "misdemeanor",
+    "fineAmount": 5000,
+    "reducedFineAmount": 0,
+    "pointsDeducted": 6,
+    "legalReference": "المادة 183 من مدونة السير"
+  },
+  {
+    "code": "J-002",
+    "title": "الفرار بعد ارتكاب حادثة سير (جنحة الفرار)",
+    "degree": "misdemeanor",
+    "fineAmount": 2000,
+    "reducedFineAmount": 0,
+    "pointsDeducted": 6,
+    "legalReference": "المادة 182 من مدونة السير"
+  },
+  {
+    "code": "J-003",
+    "title": "تجاوز السرعة المسموح بها بـ 50 كلم/س فأكثر",
+    "degree": "misdemeanor",
+    "fineAmount": 2000,
+    "reducedFineAmount": 0,
+    "pointsDeducted": 6,
+    "legalReference": "المادة 184 مكرر من مدونة السير"
+  },
+  {
+    "code": "J-004",
+    "title": "السياقة بدون رخصة سياقة صالحة لصنف المركبة",
+    "degree": "misdemeanor",
+    "fineAmount": 2000,
+    "reducedFineAmount": 0,
+    "pointsDeducted": 0,
+    "legalReference": "المادة 148 من مدونة السير"
+  }
+]
