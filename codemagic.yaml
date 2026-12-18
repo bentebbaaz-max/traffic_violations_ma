@@ -1,0 +1,20 @@
+workflows:
+  android-apk-only:
+    name: Android APK Only
+    max_build_duration: 60
+    environment:
+      flutter: stable
+    scripts:
+      - name: Ensure Android runner exists
+        script: |
+          if [ ! -d "android" ]; then
+            flutter create --platforms=android --org ma.trafficviolations .
+          fi
+      - name: Get Flutter packages
+        script: |
+          flutter pub get
+      - name: Build Android APK
+        script: |
+          flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk
